@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- =========================================================================
+       SEO & PAGE METADATA
+       EDIT: Update the page title, description, or keywords below as needed.
+       ========================================================================= -->
+  <title>Fathima Faara | BICT (Hons) Undergraduate Portfolio</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Fathima Faara, a Bachelor of Information and Communication Technology (Honours) undergraduate at the University of Vavuniya, Sri Lanka, aspiring to become a Cloud Engineer."
+  />
+  <meta
+    name="keywords"
+    content="Fathima Faara, BICT Honours, University of Vavuniya, Cloud Engineer, Software Development, Portfolio, Sri Lanka, Python, Java, Computer Networking"
+  />
+  <meta name="author" content="Fathima Faara" />
+
+  <!-- Open Graph Social Sharing Metadata -->
+  <meta property="og:title" content="Fathima Faara | BICT (Hons) Undergraduate Portfolio" />
+  <meta
+    property="og:description"
+    content="Academic journey, technical skills, projects, certifications, and career goals of Fathima Faara, BICT (Hons) undergraduate aspiring to become a Cloud Engineer."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+
+  <!-- Google Fonts (Gracefully falls back to system sans-serif fonts when offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Stylesheet (All styling is kept in css/style.css) -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================================
+       STICKY NAVIGATION BAR
+       ========================================================================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <!-- EDIT: Personal Brand Name -->
+      <a href="#home" class="brand-wordmark">Fathima Faara</a>
+
+      <!-- Mobile Hamburger Toggle Button -->
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <!-- Primary Navigation Links -->
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#certificates" class="nav-link" data-section="certificates">Certificates</a></li>
+          <li><a href="#resume" class="nav-link" data-section="resume">Resume</a></li>
+          <li><a href="#career-goals" class="nav-link" data-section="career-goals">Career Goals</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =======================================================================
+         1. HOME / HERO SECTION
+         EDIT: Update your name, title, intro, social links, or profile photo path.
+         ======================================================================= -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-kicker">University of Vavuniya, Sri Lanka</p>
+          <h1 class="hero-title">Fathima Faara</h1>
+          <p class="hero-subtitle">BICT (Hons) Undergraduate | Aspiring Cloud Engineer</p>
+          <p class="hero-intro">
+            I am a Bachelor of Information and Communication Technology (Honours) undergraduate at the University of Vavuniya, Sri Lanka. I am passionate about technology, software development, cloud computing, and creating practical solutions to real-world problems.
+          </p>
+
+          <!-- Primary Hero Actions -->
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View My Projects
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6" />
+              </svg>
+            </a>
+
+            <!-- EDIT: Replace assets/CV.pdf with your actual CV file when ready -->
+            <a href="assets/CV.pdf" download="CV.pdf" class="btn btn-secondary" data-cv-download>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
+              </svg>
+              Download CV
+            </a>
+          </div>
+
+          <!-- CV Availability Notice (Displayed dynamically if assets/CV.pdf is missing) -->
+          <p class="cv-feedback" data-cv-feedback role="status" aria-live="polite" hidden></p>
+
+          <!-- Direct Social Profile Buttons -->
+          <div class="hero-socials">
+            <a
+              href="https://www.linkedin.com/in/fathimafaara"
+              class="btn btn-outline btn-sm"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit Fathima Faara on LinkedIn (opens in a new tab)"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+              LinkedIn
+            </a>
+
+            <a
+              href="https://github.com/fathimafaara"
+              class="btn btn-outline btn-sm"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit Fathima Faara on GitHub (opens in a new tab)"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Profile Photograph Slot -->
+        <div class="hero-media">
+          <div class="profile-frame" data-media-container>
+            <!-- EDIT: Place your portrait photo at images/profile.jpg -->
+            <img
+              src="images/profile.jpg"
+              alt="Portrait photograph of Fathima Faara"
+              class="profile-image"
+              data-fallback-img
+            />
+            <!-- Elegant Placeholder shown automatically when images/profile.jpg is not yet present -->
+            <div class="media-placeholder profile-placeholder" data-media-placeholder hidden>
+              <div class="placeholder-monogram" aria-hidden="true">FF</div>
+              <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.5 20.25a7.5 7.5 0 0115 0" />
+              </svg>
+              <p class="placeholder-title">Fathima Faara</p>
+              <p class="placeholder-note">Profile photo slot ready at <code>images/profile.jpg</code></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         2. ABOUT ME SECTION
+         EDIT: Update your personal biography paragraphs below.
+         ======================================================================= -->
+    <section id="about" class="section section-surface reveal">
+      <div class="container about-grid">
+        <div class="about-header">
+          <p class="section-eyebrow">Profile</p>
+          <h2 class="section-title">About Me</h2>
+          <dl class="about-highlights">
+            <div class="highlight-row">
+              <dt>Degree</dt>
+              <dd>BICT (Hons)</dd>
+            </div>
+            <div class="highlight-row">
+              <dt>University</dt>
+              <dd>University of Vavuniya</dd>
+            </div>
+            <div class="highlight-row">
+              <dt>Location</dt>
+              <dd>Sri Lanka</dd>
+            </div>
+            <div class="highlight-row">
+              <dt>Career Focus</dt>
+              <dd>Cloud Engineering</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="about-prose">
+          <p>
+            I am Fathima Faara, an undergraduate student pursuing a Bachelor of Information and Communication Technology (Honours) degree at the University of Vavuniya, Sri Lanka.
+          </p>
+          <p>
+            I am passionate about technology, software development, cloud computing, and creating innovative solutions to real-world problems.
+          </p>
+          <p>
+            Through my academic journey, I have gained experience in programming, web development, and software development. I have also worked on academic group projects and individual projects that help me strengthen my technical knowledge, teamwork, and problem-solving skills.
+          </p>
+          <p>
+            I am continuously improving my knowledge and working towards my long-term goal of becoming a skilled Cloud Engineer.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         3. EDUCATION SECTION
+         EDIT: Add or update degree cards below in the future.
+         ======================================================================= -->
+    <section id="education" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Academic Background</p>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="education-list">
+          <article class="card education-card">
+            <div class="education-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+              </svg>
+            </div>
+            <div class="education-body">
+              <h3 class="card-title">Bachelor of Information and Communication Technology (Honours)</h3>
+              <p class="education-institution">University of Vavuniya, Sri Lanka</p>
+              <p class="education-status">Status: Currently Studying</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4. TECHNICAL SKILLS SECTION
+         EDIT: Copy a <li class="skill-item"> inside any category to add new skills,
+               or copy an <article class="card skill-card"> to add a new category.
+         ======================================================================= -->
+    <section id="skills" class="section section-surface reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Capabilities</p>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-lead">
+            Core programming languages, web technologies, databases, design tools, networking, and cloud foundations gained through coursework and self-study.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1: Programming Languages -->
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+              </svg>
+              <h3 class="card-title">Programming Languages</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item"><span class="skill-name">C</span><span class="skill-level">Academic Experience</span></li>
+              <li class="skill-item"><span class="skill-name">C++</span><span class="skill-level">Academic Experience</span></li>
+              <li class="skill-item"><span class="skill-name">C#</span><span class="skill-level">Familiar</span></li>
+              <li class="skill-item"><span class="skill-name">Java</span><span class="skill-level">Academic Experience</span></li>
+              <li class="skill-item"><span class="skill-name">Python</span><span class="skill-level">Academic Experience</span></li>
+            </ul>
+          </article>
+
+          <!-- Category 2: Web Development -->
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9" />
+              </svg>
+              <h3 class="card-title">Web Development</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item"><span class="skill-name">HTML</span><span class="skill-level">Familiar</span></li>
+              <li class="skill-item"><span class="skill-name">CSS</span><span class="skill-level">Familiar</span></li>
+              <li class="skill-item"><span class="skill-name">JavaScript</span><span class="skill-level">Academic Experience</span></li>
+            </ul>
+          </article>
+
+          <!-- Category 3: Database -->
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+              </svg>
+              <h3 class="card-title">Database</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item"><span class="skill-name">SQL Server</span><span class="skill-level">Academic Experience</span></li>
+            </ul>
+          </article>
+
+          <!-- Category 4: Software / Design Tools -->
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+              <h3 class="card-title">Software / Design Tools</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item"><span class="skill-name">Visual Studio</span><span class="skill-level">Familiar</span></li>
+              <li class="skill-item"><span class="skill-name">Figma</span><span class="skill-level">Familiar</span></li>
+            </ul>
+          </article>
+
+          <!-- Category 5: Cloud Computing -->
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+              </svg>
+              <h3 class="card-title">Cloud Computing</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item"><span class="skill-name">Cloud Computing Fundamentals</span><span class="skill-level">Learning</span></li>
+              <li class="skill-item"><span class="skill-name">Cloud Technologies</span><span class="skill-level">Learning</span></li>
+            </ul>
+          </article>
+
+          <!-- Category 6: Networking -->
+          <article class="card skill-card">
+            <div class="skill-card-head">
+              <svg class="category-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <circle cx="12" cy="5" r="2" />
+                <circle cx="5" cy="19" r="2" />
+                <circle cx="19" cy="19" r="2" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 7v5m0 0l-5.5 5.5M12 12l5.5 5.5" />
+              </svg>
+              <h3 class="card-title">Networking</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item"><span class="skill-name">Computer Networking Fundamentals</span><span class="skill-level">Academic Experience</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         5. PROJECTS SECTION
+         EDIT: To add a new project, duplicate one <article class="card project-card">
+               block, update the text, image path, and data-* attributes.
+               The View Details modal automatically reads from these attributes!
+         ======================================================================= -->
+    <section id="projects" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Selected Work</p>
+          <h2 class="section-title">Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- PROJECT 1: Personal Data Backup Readiness Checker -->
+          <article
+            class="card project-card"
+            data-project-title="Personal Data Backup Readiness Checker"
+            data-project-category="Individual Project"
+            data-project-tech="Python, File System Operations, Hashing, PyCharm, Git, GitHub"
+            data-project-description="Developed a Python-based tool to analyze folder structures and evaluate backup readiness. The system identifies duplicate files using hashing, detects large files and empty folders, analyzes storage usage by category, and generates a comprehensive backup readiness report."
+            data-project-image="images/project-backup.jpg"
+            data-project-github="https://github.com/fathimafaara/Personal-Data-Backup-Readiness-Checker.git"
+          >
+            <div class="project-media" data-media-container>
+              <img
+                src="images/project-backup.jpg"
+                alt="Screenshot of Personal Data Backup Readiness Checker Python application"
+                class="project-image"
+                data-fallback-img
+              />
+              <div class="media-placeholder project-placeholder" data-media-placeholder hidden>
+                <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z" />
+                </svg>
+                <p class="placeholder-title">Personal Data Backup Readiness Checker</p>
+                <p class="placeholder-note">Screenshot path: <code>images/project-backup.jpg</code></p>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <p class="meta-line">Individual Project</p>
+              <h3 class="card-title">Personal Data Backup Readiness Checker</h3>
+              <p class="card-text">
+                Developed a Python-based tool to analyze folder structures and evaluate backup readiness. The system identifies duplicate files using hashing, detects large files and empty folders, analyzes storage usage by category, and generates a comprehensive backup readiness report.
+              </p>
+              <p class="project-components">
+                <strong>Technologies:</strong> Python, File System Operations, Hashing, PyCharm, Git, GitHub
+              </p>
+            </div>
+
+            <div class="project-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-project>
+                View Details
+              </button>
+              <a
+                href="https://github.com/fathimafaara/Personal-Data-Backup-Readiness-Checker.git"
+                class="btn btn-outline btn-sm"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View Personal Data Backup Readiness Checker on GitHub (opens in a new tab)"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                </svg>
+                View on GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: Linux Server Security & Access Control Management System -->
+          <article
+            class="card project-card"
+            data-project-title="Linux Server Security & Access Control Management System"
+            data-project-category="Individual Project"
+            data-project-tech="Linux, Ubuntu Server, SSH, UFW, ACL, Git, GitHub"
+            data-project-description="Developed a Linux server security project focused on managing user access, groups, file permissions, and access control lists. Configured SSH security, firewall rules, and performed security auditing and access verification to improve server security and administration."
+            data-project-image="images/project-linux-security.jpg"
+            data-project-github="https://github.com/fathimafaara/Linux-Server-Security.git"
+          >
+            <div class="project-media" data-media-container>
+              <img
+                src="images/project-linux-security.jpg"
+                alt="Screenshot of Linux Server Security & Access Control Management System project"
+                class="project-image"
+                data-fallback-img
+              />
+              <div class="media-placeholder project-placeholder" data-media-placeholder hidden>
+                <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 4v5c0 5-3.5 8.5-7 9.5-3.5-1-7-4.5-7-9.5V7l7-4z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9.5 12l1.75 1.75L15 10" />
+                </svg>
+                <p class="placeholder-title">Linux Server Security &amp; Access Control Management System</p>
+                <p class="placeholder-note">Screenshot path: <code>images/project-linux-security.jpg</code></p>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <p class="meta-line">Individual Project</p>
+              <h3 class="card-title">Linux Server Security &amp; Access Control Management System</h3>
+              <p class="card-text">
+                Developed a Linux server security project focused on managing user access, groups, file permissions, and access control lists. Configured SSH security, firewall rules, and performed security auditing and access verification to improve server security and administration.
+              </p>
+              <p class="project-components">
+                <strong>Technologies:</strong> Linux, Ubuntu Server, SSH, UFW, ACL, Git, GitHub
+              </p>
+            </div>
+
+            <div class="project-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-project>
+                View Details
+              </button>
+              <a
+                href="https://github.com/fathimafaara/Linux-Server-Security.git"
+                class="btn btn-outline btn-sm"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View Linux Server Security & Access Control Management System on GitHub (opens in a new tab)"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                </svg>
+                View on GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 3: Linux Infrastructure Deployment & Automation System -->
+          <article
+            class="card project-card"
+            data-project-title="Linux Infrastructure Deployment & Automation System"
+            data-project-category="Individual Project"
+            data-project-tech="Linux, Ubuntu Server, Bash Scripting, Shell Automation, System Administration, Git, GitHub"
+            data-project-description="Developed a Linux Infrastructure Deployment & Automation System using Bash scripting on Ubuntu Server to automate essential Linux system administration tasks through individual scripts and an interactive menu-driven interface."
+            data-project-image="images/project-linux-automation.jpg"
+            data-project-github="https://github.com/fathimafaara/Linux-Infrastructure-Automation.git"
+          >
+            <div class="project-media" data-media-container>
+              <img
+                src="images/project-linux-automation.jpg"
+                alt="Screenshot of Linux Infrastructure Deployment & Automation System project"
+                class="project-image"
+                data-fallback-img
+              />
+              <div class="media-placeholder project-placeholder" data-media-placeholder hidden>
+                <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="16" rx="2" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 9l3 3-3 3m5 0h5" />
+                </svg>
+                <p class="placeholder-title">Linux Infrastructure Deployment &amp; Automation System</p>
+                <p class="placeholder-note">Screenshot path: <code>images/project-linux-automation.jpg</code></p>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <p class="meta-line">Individual Project</p>
+              <h3 class="card-title">Linux Infrastructure Deployment &amp; Automation System</h3>
+              <p class="card-text">
+                Developed a Linux Infrastructure Deployment &amp; Automation System using Bash scripting on Ubuntu Server to automate essential Linux system administration tasks through individual scripts and an interactive menu-driven interface.
+              </p>
+              <p class="project-components">
+                <strong>Technologies:</strong> Linux, Ubuntu Server, Bash Scripting, Shell Automation, System Administration, Git, GitHub
+              </p>
+            </div>
+
+            <div class="project-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-project>
+                View Details
+              </button>
+              <a
+                href="https://github.com/fathimafaara/Linux-Infrastructure-Automation.git"
+                class="btn btn-outline btn-sm"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View Linux Infrastructure Deployment & Automation System on GitHub (opens in a new tab)"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                </svg>
+                View on GitHub
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         6. CERTIFICATES AND ACHIEVEMENTS SECTION
+         EDIT: To add a new certificate, copy one <article class="card certificate-card">
+               block, update the title, institution, image src, and alt text.
+               Add your image file into the images/ folder.
+               The interactive Lightbox will automatically work for new cards!
+         ======================================================================= -->
+    <section id="certificates" class="section section-surface reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Verified Learning</p>
+          <h2 class="section-title">Certificates &amp; Achievements</h2>
+          <p class="section-lead">
+            Completed certifications in programming and networking. Select any certificate card to view it in a larger lightbox.
+          </p>
+        </div>
+
+        <div class="certificates-grid">
+          <!-- Certificate 1 -->
+          <article class="card certificate-card">
+            <button
+              type="button"
+              class="certificate-trigger"
+              data-cert-trigger
+              data-cert-title="Python for Beginners"
+              data-cert-issuer="University of Moratuwa"
+              data-cert-image="images/certificate-python-beginners.jpg"
+              aria-label="Open enlarged view of Python for Beginners certificate from University of Moratuwa"
+            >
+              <div class="certificate-media" data-media-container>
+                <!-- EDIT: Replace images/certificate-python-beginners.jpg with your certificate file -->
+                <img
+                  src="images/certificate-python-beginners.jpg"
+                  alt="Python for Beginners certificate issued by University of Moratuwa"
+                  class="certificate-image"
+                  data-fallback-img
+                />
+                <div class="media-placeholder certificate-placeholder" data-media-placeholder hidden>
+                  <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                  </svg>
+                  <p class="placeholder-title">Python for Beginners</p>
+                  <p class="placeholder-note">Upload at <code>images/certificate-python-beginners.jpg</code></p>
+                </div>
+              </div>
+              <div class="certificate-body">
+                <h3 class="card-title">Python for Beginners</h3>
+                <p class="certificate-issuer">University of Moratuwa</p>
+                <span class="certificate-action-hint">View Certificate</span>
+              </div>
+            </button>
+          </article>
+
+          <!-- Certificate 2 -->
+          <article class="card certificate-card">
+            <button
+              type="button"
+              class="certificate-trigger"
+              data-cert-trigger
+              data-cert-title="Python Programming"
+              data-cert-issuer="University of Moratuwa"
+              data-cert-image="images/certificate-python-programming.jpg"
+              aria-label="Open enlarged view of Python Programming certificate from University of Moratuwa"
+            >
+              <div class="certificate-media" data-media-container>
+                <!-- EDIT: Replace images/certificate-python-programming.jpg with your certificate file -->
+                <img
+                  src="images/certificate-python-programming.jpg"
+                  alt="Python Programming certificate issued by University of Moratuwa"
+                  class="certificate-image"
+                  data-fallback-img
+                />
+                <div class="media-placeholder certificate-placeholder" data-media-placeholder hidden>
+                  <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                  </svg>
+                  <p class="placeholder-title">Python Programming</p>
+                  <p class="placeholder-note">Upload at <code>images/certificate-python-programming.jpg</code></p>
+                </div>
+              </div>
+              <div class="certificate-body">
+                <h3 class="card-title">Python Programming</h3>
+                <p class="certificate-issuer">University of Moratuwa</p>
+                <span class="certificate-action-hint">View Certificate</span>
+              </div>
+            </button>
+          </article>
+
+          <!-- Certificate 3 -->
+          <article class="card certificate-card">
+            <button
+              type="button"
+              class="certificate-trigger"
+              data-cert-trigger
+              data-cert-title="Networking Basics"
+              data-cert-issuer="Cisco Networking Academy"
+              data-cert-image="images/certificate-networking-basics.jpg"
+              aria-label="Open enlarged view of Networking Basics certificate from Cisco Networking Academy"
+            >
+              <div class="certificate-media" data-media-container>
+                <!-- EDIT: Replace images/certificate-networking-basics.jpg with your certificate file -->
+                <img
+                  src="images/certificate-networking-basics.jpg"
+                  alt="Networking Basics certificate issued by Cisco Networking Academy"
+                  class="certificate-image"
+                  data-fallback-img
+                />
+                <div class="media-placeholder certificate-placeholder" data-media-placeholder hidden>
+                  <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                  </svg>
+                  <p class="placeholder-title">Networking Basics</p>
+                  <p class="placeholder-note">Upload at <code>images/certificate-networking-basics.jpg</code></p>
+                </div>
+              </div>
+              <div class="certificate-body">
+                <h3 class="card-title">Networking Basics</h3>
+                <p class="certificate-issuer">Cisco Networking Academy</p>
+                <span class="certificate-action-hint">View Certificate</span>
+              </div>
+            </button>
+          </article>
+
+          <!-- Certificate 4 -->
+          <article class="card certificate-card">
+            <button
+              type="button"
+              class="certificate-trigger"
+              data-cert-trigger
+              data-cert-title="AWS Cloud Practitioner Essentials"
+              data-cert-issuer="AWS Training &amp; Certification"
+              data-cert-image="images/certificate-aws-cloud-practitioner-essentials.jpg"
+              aria-label="Open enlarged view of AWS Cloud Practitioner Essentials certificate from AWS Training &amp; Certification"
+            >
+              <div class="certificate-media" data-media-container>
+                <!-- EDIT: Add your certificate image at images/certificate-aws-cloud-practitioner-essentials.jpg -->
+                <img
+                  src="images/certificate-aws-cloud-practitioner-essentials.jpg"
+                  alt="AWS Cloud Practitioner Essentials certificate issued by AWS Training &amp; Certification"
+                  class="certificate-image"
+                  data-fallback-img
+                />
+                <div class="media-placeholder certificate-placeholder" data-media-placeholder hidden>
+                  <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                  </svg>
+                  <p class="placeholder-title">AWS Cloud Practitioner Essentials</p>
+                  <p class="placeholder-note">Upload at <code>images/certificate-aws-cloud-practitioner-essentials.jpg</code></p>
+                </div>
+              </div>
+              <div class="certificate-body">
+                <h3 class="card-title">AWS Cloud Practitioner Essentials</h3>
+                <p class="certificate-issuer">AWS Training &amp; Certification</p>
+                <span class="certificate-action-hint">View Certificate</span>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         7. SOFT SKILLS SECTION
+         EDIT: Update descriptions or add/remove soft skill cards below.
+         ======================================================================= -->
+    <section id="soft-skills" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Interpersonal Strengths</p>
+          <h2 class="section-title">Soft Skills</h2>
+        </div>
+
+        <div class="soft-skills-grid">
+          <article class="card soft-skill-card">
+            <svg class="soft-skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h8m-8 4h5m-7 6l-3 2V5a2 2 0 012-2h14a2 2 0 012 2v11a2 2 0 01-2 2H6z" />
+            </svg>
+            <h3 class="card-title">Communication</h3>
+            <p class="card-text">Explaining technical ideas clearly in academic presentations, documentation, and team discussions.</p>
+          </article>
+
+          <article class="card soft-skill-card">
+            <svg class="soft-skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            <h3 class="card-title">Teamwork</h3>
+            <p class="card-text">Collaborating constructively with peers across software and hardware academic group projects.</p>
+          </article>
+
+          <article class="card soft-skill-card">
+            <svg class="soft-skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+            </svg>
+            <h3 class="card-title">Problem Solving</h3>
+            <p class="card-text">Breaking complex technical challenges into logical, testable steps to build practical solutions.</p>
+          </article>
+
+          <article class="card soft-skill-card">
+            <svg class="soft-skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 7v5l3 3" />
+            </svg>
+            <h3 class="card-title">Time Management</h3>
+            <p class="card-text">Balancing university coursework, practical assignments, and independent technical learning effectively.</p>
+          </article>
+
+          <article class="card soft-skill-card">
+            <svg class="soft-skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h5M20 20v-5h-5M5.636 18.364A9 9 0 0020 12M18.364 5.636A9 9 0 004 12" />
+            </svg>
+            <h3 class="card-title">Adaptability</h3>
+            <p class="card-text">Adjusting smoothly to new programming languages, tools, and evolving project requirements.</p>
+          </article>
+
+          <article class="card soft-skill-card">
+            <svg class="soft-skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>
+            <h3 class="card-title">Willingness to Learn</h3>
+            <p class="card-text">Proactively exploring new cloud platforms, networking concepts, and engineering best practices.</p>
+          </article>
+
+          <article class="card soft-skill-card">
+            <svg class="soft-skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2z" />
+            </svg>
+            <h3 class="card-title">Leadership</h3>
+            <p class="card-text">Encouraging shared accountability, coordinating tasks, and supporting team progress toward milestones.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         8. CAREER GOALS SECTION
+         EDIT: Update short-term and long-term career aspirations below.
+         ======================================================================= -->
+    <section id="career-goals" class="section section-surface reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Roadmap</p>
+          <h2 class="section-title">Career Goals</h2>
+        </div>
+
+        <div class="goals-grid">
+          <article class="card goal-card goal-card-short-term">
+            <p class="goal-step">01. Near Horizon</p>
+            <h3 class="card-title">Short-Term Goals</h3>
+            <p class="card-text">
+              My short-term goal is to strengthen my programming skills, improve my knowledge of computer networking and Linux, explore cloud computing technologies, and develop practical projects while successfully completing my degree.
+            </p>
+          </article>
+
+          <article class="card goal-card goal-card-long-term">
+            <p class="goal-step">02. Cloud Engineering Aspiration</p>
+            <h3 class="card-title">Long-Term Goals</h3>
+            <p class="card-text">
+              My long-term goal is to become a skilled Cloud Engineer who can design, implement, and manage reliable and scalable cloud solutions. I aim to continuously develop my knowledge of cloud platforms, networking, automation, and cloud security while exploring opportunities for professional growth.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         9. RESUME SECTION
+         EDIT: Update summary, skills, projects, certifications, or contact details.
+               Replace assets/CV.pdf anytime without editing this HTML layout.
+         ======================================================================= -->
+    <section id="resume" class="section reveal">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header">
+            <p class="section-eyebrow">Curriculum Vitae</p>
+            <h2 class="section-title">Resume</h2>
+          </div>
+
+          <div class="resume-download-wrap">
+            <div class="resume-actions">
+              <!-- EDIT: Replace assets/CV.pdf to enable instant download -->
+              <a href="assets/CV.pdf" download="CV.pdf" class="btn btn-primary" data-cv-download>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
+                </svg>
+                Download CV
+              </a>
+              <a
+                href="assets/CV.pdf"
+                class="btn btn-outline"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View CV PDF in a new browser tab"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                </svg>
+                View CV
+              </a>
+            </div>
+            <p class="cv-feedback" data-cv-feedback role="status" aria-live="polite" hidden></p>
+          </div>
+        </div>
+
+        <div class="card resume-sheet">
+          <div class="resume-top">
+            <div>
+              <h3 class="resume-name">Fathima Faara</h3>
+              <p class="resume-role">BICT (Hons) Undergraduate | Aspiring Cloud Engineer</p>
+            </div>
+            <ul class="resume-contact-list">
+              <li>
+                <span>Email:</span>
+                <a href="mailto:fathimafaara20@gmail.com">fathimafaara20@gmail.com</a>
+              </li>
+              <li>
+                <span>LinkedIn:</span>
+                <a href="https://www.linkedin.com/in/fathimafaara" target="_blank" rel="noopener noreferrer">linkedin.com/in/fathimafaara</a>
+              </li>
+              <li>
+                <span>GitHub:</span>
+                <a href="https://github.com/fathimafaara" target="_blank" rel="noopener noreferrer">github.com/fathimafaara</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="resume-block">
+            <h4 class="resume-heading">Professional Summary</h4>
+            <p class="resume-text">
+              Fathima Faara is a Bachelor of Information and Communication Technology (Honours) undergraduate at the University of Vavuniya, Sri Lanka. She has academic experience in programming, web development, and software development. She has completed individual and collaborative academic projects and is interested in cloud computing. She continuously works to improve her technical and problem-solving skills, with the goal of becoming a Cloud Engineer.
+            </p>
+          </div>
+
+          <div class="resume-columns">
+            <div class="resume-col">
+              <div class="resume-block">
+                <h4 class="resume-heading">Education</h4>
+                <ul class="resume-list">
+                  <li>
+                    <strong>BICT (Hons)</strong> — University of Vavuniya, Sri Lanka — Currently Studying
+                  </li>
+                </ul>
+              </div>
+
+              <div class="resume-block">
+                <h4 class="resume-heading">Technical Skills</h4>
+                <p class="resume-text">
+                  HTML, CSS, JavaScript, C, C++, C#, Java, Python, SQL Server, Visual Studio, Figma
+                </p>
+              </div>
+
+              <div class="resume-block">
+                <h4 class="resume-heading">Soft Skills</h4>
+                <ul class="resume-list">
+                  <li>Communication</li>
+                  <li>Teamwork</li>
+                  <li>Problem Solving</li>
+                  <li>Time Management</li>
+                  <li>Adaptability</li>
+                  <li>Willingness to Learn</li>
+                  <li>Leadership</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="resume-col">
+              <div class="resume-block">
+                <h4 class="resume-heading">Projects</h4>
+                <ul class="resume-list">
+                  <li>
+                    <strong>Personal Data Backup Readiness Checker</strong> — Python — Individual Project
+                  </li>
+                  <li>
+                    <strong>Linux Server Security &amp; Access Control Management System</strong> — Linux, Ubuntu Server, SSH, UFW, ACL, Git, GitHub — Individual Project
+                  </li>
+                  <li>
+                    <strong>Linux Infrastructure Deployment &amp; Automation System</strong> — Linux, Ubuntu Server, Bash Scripting, Shell Automation, System Administration, Git, GitHub — Individual Project
+                  </li>
+                </ul>
+              </div>
+
+              <div class="resume-block">
+                <h4 class="resume-heading">Certifications</h4>
+                <ul class="resume-list">
+                  <li><strong>Python for Beginners</strong> — University of Moratuwa</li>
+                  <li><strong>Python Programming</strong> — University of Moratuwa</li>
+                  <li><strong>Networking Basics</strong> — Cisco Networking Academy</li>
+                  <li><strong>AWS Cloud Practitioner Essentials</strong> — AWS Training &amp; Certification</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         10. CONTACT SECTION
+         EDIT: Update your email, location, LinkedIn, or GitHub URLs below.
+         ======================================================================= -->
+    <section id="contact" class="section section-surface reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Get In Touch</p>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-lead">
+            Feel free to connect via email, LinkedIn, or GitHub for academic collaborations, learning opportunities, or entry-level cloud and software discussions.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Direct Contact Details -->
+          <div class="card contact-info-card">
+            <h3 class="card-title">Direct Contact Information</h3>
+            <ul class="contact-details-list">
+              <li class="contact-detail-item">
+                <span class="contact-icon-wrap" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:fathimafaara20@gmail.com" class="contact-value">fathimafaara20@gmail.com</a>
+                </div>
+              </li>
+
+              <li class="contact-detail-item">
+                <span class="contact-icon-wrap" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Sri Lanka</span>
+                </div>
+              </li>
+
+              <li class="contact-detail-item">
+                <span class="contact-icon-wrap" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">LinkedIn</span>
+                  <a
+                    href="https://www.linkedin.com/in/fathimafaara"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-value"
+                  >
+                    https://www.linkedin.com/in/fathimafaara
+                  </a>
+                </div>
+              </li>
+
+              <li class="contact-detail-item">
+                <span class="contact-icon-wrap" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-label">GitHub</span>
+                  <a
+                    href="https://github.com/fathimafaara"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-value"
+                  >
+                    https://github.com/fathimafaara
+                  </a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Optional Front-End Demonstration Contact Form -->
+          <div class="card contact-form-card">
+            <h3 class="card-title">Send a Message</h3>
+            <p class="form-helper-note">
+              Front-end validation demonstration. To send an actual inquiry, please use the email link directly.
+            </p>
+
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Name <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Enter your name"
+                  autocomplete="name"
+                  required
+                  aria-describedby="error-name"
+                />
+                <p class="form-error" id="error-name" aria-live="polite"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Email <span aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="form-input"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                  aria-describedby="error-email"
+                />
+                <p class="form-error" id="error-email" aria-live="polite"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Message <span aria-hidden="true">*</span></label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="4"
+                  class="form-input form-textarea"
+                  placeholder="Write your message here..."
+                  required
+                  aria-describedby="error-message"
+                ></textarea>
+                <p class="form-error" id="error-message" aria-live="polite"></p>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Send</button>
+
+              <div
+                id="form-status"
+                class="form-status"
+                role="status"
+                aria-live="polite"
+                hidden
+              ></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       ENHANCED PROFESSIONAL FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Section 1: Personal Branding -->
+        <div class="footer-brand-col">
+          <h2 class="footer-brand-name">Fathima Faara</h2>
+          <p class="footer-brand-title">BICT (Hons) Undergraduate | Aspiring Cloud Engineer</p>
+          <p class="footer-brand-desc">
+            Passionate about technology, software development, and cloud computing. Continuously learning and building practical solutions while working towards becoming a skilled Cloud Engineer.
+          </p>
+
+          <!-- Section 5: Social Links -->
+          <div class="footer-socials" aria-label="Social links">
+            <a
+              href="https://www.linkedin.com/in/fathimafaara"
+              class="footer-social-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Fathima Faara on LinkedIn (opens in a new tab)"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+            </a>
+
+            <a
+              href="https://github.com/fathimafaara"
+              class="footer-social-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Fathima Faara on GitHub (opens in a new tab)"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+              </svg>
+            </a>
+
+            <a
+              href="mailto:fathimafaara20@gmail.com"
+              class="footer-social-link"
+              aria-label="Send email to fathimafaara20@gmail.com"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Section 2: Quick Navigation -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Quick Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Technical Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#career-goals">Career Goals</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Section 3: Contact Information -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact Information</h3>
+          <ul class="footer-contact-list">
+            <li>
+              <span class="footer-meta-label">Email</span>
+              <a href="mailto:fathimafaara20@gmail.com">fathimafaara20@gmail.com</a>
+            </li>
+            <li>
+              <span class="footer-meta-label">Location</span>
+              <span>Sri Lanka</span>
+            </li>
+            <li>
+              <span class="footer-meta-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/fathimafaara" target="_blank" rel="noopener noreferrer">linkedin.com/in/fathimafaara</a>
+            </li>
+            <li>
+              <span class="footer-meta-label">GitHub</span>
+              <a href="https://github.com/fathimafaara" target="_blank" rel="noopener noreferrer">github.com/fathimafaara</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Section 4: Career Interests -->
+        <div class="footer-col">
+          <h3 class="footer-heading">Career Interests</h3>
+          <ul class="footer-interests">
+            <li>Cloud Computing</li>
+            <li>Computer Networking</li>
+            <li>Software Development</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Section 6 & 7: Copyright + Back-to-Top -->
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          <p>&copy; 2026 Fathima Faara. All Rights Reserved.</p>
+          <p>Designed &amp; Developed by Fathima Faara</p>
+        </div>
+
+        <a href="#top" class="footer-back-top">
+          Back to Top
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button (Visible after scrolling down) -->
+  <button
+    type="button"
+    id="back-to-top-btn"
+    class="floating-back-top"
+    aria-label="Back to top"
+    hidden
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+    </svg>
+  </button>
+
+  <!-- =========================================================================
+       ACCESSIBLE PROJECT DETAILS MODAL
+       ========================================================================= -->
+  <div
+    id="project-modal"
+    class="modal-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="project-modal-title"
+    hidden
+  >
+    <div class="modal-dialog project-modal-dialog">
+      <button
+        type="button"
+        class="modal-close"
+        id="project-modal-close"
+        aria-label="Close project details"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="modal-media" id="project-modal-media">
+        <img id="project-modal-img" src="" alt="" class="modal-img" />
+        <div id="project-modal-placeholder" class="media-placeholder modal-placeholder" hidden>
+          <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z" />
+          </svg>
+          <p class="placeholder-title" id="project-modal-placeholder-title"></p>
+          <p class="placeholder-note" id="project-modal-placeholder-path"></p>
+        </div>
+      </div>
+
+      <div class="modal-content">
+        <p class="meta-line" id="project-modal-meta"></p>
+        <h3 class="modal-title" id="project-modal-title"></h3>
+        <p class="modal-description" id="project-modal-description"></p>
+        <p class="modal-tech" id="project-modal-tech"></p>
+        <div class="modal-actions">
+          <a
+            id="project-modal-github"
+            href="#"
+            class="btn btn-primary btn-sm"
+            target="_blank"
+            rel="noopener noreferrer"
+            hidden
+          >
+            View GitHub Repository
+          </a>
+          <button type="button" class="btn btn-outline btn-sm" id="project-modal-done">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       ACCESSIBLE CERTIFICATE LIGHTBOX MODAL
+       ========================================================================= -->
+  <div
+    id="certificate-lightbox"
+    class="modal-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    hidden
+  >
+    <div class="modal-dialog lightbox-dialog">
+      <button
+        type="button"
+        class="modal-close"
+        id="lightbox-close"
+        aria-label="Close certificate lightbox"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="lightbox-media">
+        <img id="lightbox-img" src="" alt="" class="lightbox-img" />
+        <div id="lightbox-placeholder" class="media-placeholder lightbox-placeholder" hidden>
+          <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+          </svg>
+          <p class="placeholder-title" id="lightbox-placeholder-title"></p>
+          <p class="placeholder-note" id="lightbox-placeholder-path"></p>
+        </div>
+      </div>
+
+      <div class="lightbox-caption">
+        <h3 class="modal-title" id="lightbox-title"></h3>
+        <p class="certificate-issuer" id="lightbox-issuer"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript (All interactive behavior is kept in js/script.js) -->
+  <script src="js/script.js" defer></script>
+</body>
+</html>
